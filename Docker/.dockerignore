@@ -1,0 +1,28 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore log files and databases
+*.log
+*.sqlite3
+
+# Ignore compiled files
+*.o
+*.so
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Docker-related files
+docker-compose.override.yml
+Dockerfile*
+
+# Ignore IDE and editor files
+.idea/
+.vscode/
+*.swp
